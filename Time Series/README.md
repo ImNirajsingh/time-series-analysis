@@ -1,4 +1,3 @@
-markdown
 # 📈 Apple Stock Time Series Analysis
 
 A comprehensive Python-based study of **Apple Inc. (AAPL)** stock performance. This project explores data collection, visualization, and time series decomposition into trend, seasonality, and residuals.
